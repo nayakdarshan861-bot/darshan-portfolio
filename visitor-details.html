@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Visitor details guestbook powered by localStorage.">
+  <title>Visitor Details | Darshan Kannal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Darshan Kannal Portfolio Home">
+        <span class="brand-monogram">DK</span>
+        <span class="brand-text">
+          <span class="brand-name">Darshan Kannal</span>
+          <span class="brand-sub">CSE &bull; RIT Hassan</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <nav id="primaryNav" class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="journey.html" class="nav-link">Journey</a></li>
+          <li><a href="personal-details.html" class="nav-link">Personal</a></li>
+          <li><a href="visitor-details.html" class="nav-link active" aria-current="page">Visitors</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Guestbook</span>
+        <h1>Visitor Details</h1>
+        <p>Leave your name, email, and message. Submitted entries are saved right in your browser using <code>localStorage</code>—no backend required.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card card-accent">
+          <h2>Submit Your Details</h2>
+          <form id="visitorForm" novalidate>
+            <div class="form-group">
+              <label for="visitorName">Name</label>
+              <input type="text" id="visitorName" name="name" class="form-control" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="visitorEmail">Email</label>
+              <input type="email" id="visitorEmail" name="email" class="form-control" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="visitorMessage">Message</label>
+              <textarea id="visitorMessage" name="message" class="form-control" placeholder="Write a short note or feedback..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" id="submitVisitorBtn" class="btn btn-gold">Submit Details</button>
+              <button type="button" id="clearEntriesBtn" class="btn btn-danger-outline">Clear Entries</button>
+            </div>
+            <div id="visitorStatus" class="status-message" role="status" aria-live="polite"></div>
+          </form>
+        </article>
+
+        <div>
+          <div class="entries-header">
+            <h2 style="margin:0;">Submitted Entries</h2>
+            <span id="entryCount" class="badge badge-verified">0 Entries</span>
+          </div>
+          <div id="visitorEntriesList" aria-live="polite">
+            <div class="empty-state">
+              <p>No visitor entries yet. Submit the form to add your message.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <span class="brand-monogram">DK</span>
+          <div>
+            <h3>Darshan Kannal</h3>
+            <p>Computer Science &amp; Engineering Student<br>Rajeev Institute of Technology, Hassan</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Portfolio Pages</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>More</h4>
+        <ul class="footer-links">
+          <li><a href="journey.html">Learning Journey</a></li>
+          <li><a href="personal-details.html">Personal Details</a></li>
+          <li><a href="visitor-details.html">Visitor Details</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> Darshan Kannal &middot; Student Portfolio &middot; Built with HTML, CSS, JavaScript &amp; jQuery.</p>
+      <button type="button" class="back-to-top" id="backToTop" aria-label="Scroll back to top">&uarr; Top</button>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

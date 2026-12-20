@@ -3,165 +3,155 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Darshan Kannal's student portfolio showcasing education, skills, projects and learning journey.">
-  <meta name="theme-color" content="#101b19">
-  <title>Darshan Kannal | Portfolio</title>
+  <meta name="description" content="Student portfolio website of Darshan Kannal, CSE student at Rajeev Institute of Technology, Hassan.">
+  <title>Home | Darshan Kannal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="header">
-    <nav class="nav wrap" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Darshan Kannal home">DK<span>.</span></a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navList"><span></span><span></span><span></span></button>
-      <ul class="nav-list" id="navList">
-        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li><li><a href="#journey">Journey</a></li><li><a href="#messages">Visitor Details</a></li>
-        <li><a class="nav-cta" href="#contact">Contact <span>↗</span></a></li>
-      </ul>
-    </nav>
+  <header class="site-header" role="banner">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Darshan Kannal Portfolio Home">
+        <span class="brand-monogram">DK</span>
+        <span class="brand-text">
+          <span class="brand-name">Darshan Kannal</span>
+          <span class="brand-sub">CSE &bull; RIT Hassan</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <nav id="primaryNav" class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="journey.html" class="nav-link">Journey</a></li>
+          <li><a href="personal-details.html" class="nav-link">Personal</a></li>
+          <li><a href="visitor-details.html" class="nav-link">Visitors</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
-      <div class="wrap hero-layout">
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span class="eyebrow-line"></span> STUDENT PORTFOLIO · 2026</p>
-          <p class="hello">Hello, I'm</p>
-          <h1>Darshan <span>Kannal.</span></h1>
-          <h2>Student <i>·</i> Curious Learner <i>·</i> Future Professional</h2>
-          <p class="intro">Welcome to my digital space. Here you'll find my academic journey, technical skills, practice projects and the things I'm learning along the way. I'm focused on growing through curiosity, consistency and hands-on work.</p>
-          <div class="actions"><a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a><a class="btn btn-ghost" href="#contact">Let's connect</a></div>
-          <div class="hero-note"><span class="status-dot"></span> Open to learning and meaningful opportunities</div>
-        </div>
-        <div class="hero-art reveal reveal-right">
-          <div class="art-frame">
-            <div class="art-top"><span>CREATIVE MINDSET</span><span>01 / 04</span></div>
-            <div class="art-monogram">D<span>K</span></div>
-            <div class="art-bottom"><div><small>MY APPROACH</small><strong>Learn. Build. Evolve.</strong></div><span class="art-star">✳</span></div>
+  <main class="page-main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Student Portfolio &bull; Hassan, Karnataka</span>
+          <h1>Darshan Kannal</h1>
+          <p class="hero-lead">
+            Computer Science and Engineering student at Rajeev Institute of Technology, Hassan.
+            Building clean web interfaces, exploring core computer science fundamentals, and
+            documenting academic projects and growth.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-gold">Explore Projects</a>
+            <a href="resume.html" class="btn btn-outline-light">View Printable Resume</a>
+            <a href="visitor-details.html" class="btn btn-outline-light">Sign Guestbook</a>
           </div>
-          <div class="floating-tag tag-top">✦ Always learning</div>
-          <div class="floating-tag tag-bottom">Based in Karnataka, India</div>
         </div>
+        <aside class="hero-card" aria-label="Quick profile highlights">
+          <h3>Academic Profile</h3>
+          <ul class="quick-facts">
+            <li><strong>Name</strong> Darshan Kannal</li>
+            <li><strong>Program</strong> Computer Science and Engineering</li>
+            <li><strong>Institution</strong> Rajeev Institute of Technology, Hassan</li>
+            <li><strong>Portfolio Scope</strong> 10 Dedicated Pages &bull; HTML, CSS, JS &amp; jQuery</li>
+          </ul>
+        </aside>
       </div>
-      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
     </section>
 
-    <section class="section wrap about-section" id="about">
-      <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT</p><h2>A little <span>about me.</span></h2></div>
-      <div class="about-grid">
-        <div class="about-lead reveal"><p class="big-copy">I believe progress comes from <span>staying curious</span>, practising often and being willing to try something new.</p></div>
-        <div class="about-detail reveal reveal-right"><p>I'm Darshan Kannal. This portfolio brings together my education, skills and learning projects in one place. I enjoy exploring technology, understanding how things work and turning ideas into practical work.</p><p>As I continue learning, I'll use this space to document new projects, experiences and achievements. The details on this website should be updated as my journey grows.</p>
-          <div class="traits"><span>Curiosity</span><span>Teamwork</span><span>Problem solving</span><span>Continuous learning</span></div>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Overview</span>
+          <h2>Navigate the Portfolio</h2>
+          <p>Every menu item opens its own dedicated HTML page with consistent styling and responsive navigation.</p>
         </div>
-      </div>
-    </section>
-
-    <section class="section education-section" id="education">
-      <div class="wrap">
-        <div class="section-heading reveal"><p class="eyebrow">02 / EDUCATION</p><h2>The learning <span>journey.</span></h2><p class="section-lead">My academic background and the foundations I'm building.</p></div>
-        <div class="edu-grid">
-          <article class="edu-card reveal"><div class="card-index">01</div><p class="eyebrow">CURRENT EDUCATION</p><h3>Bachelor of Engineering</h3><p class="edu-place">Computer Sceince and Engineering</p><p class="edu-meta">Rajeev Institute of Technology,Hassan</p><span class="edu-line"></span></article>
-          <article class="edu-card reveal reveal-right">
-    <div class="card-index">02</div>
-    <p class="eyebrow">PREVIOUS EDUCATION</p>
-
-    <h3>SSLC (10th)</h3>
-    <p class="edu-place">Best Institution, Ballari</p>
-    <p class="edu-meta">SSLC · 10th Standard · [2021 Passing Year]</p>
-
-    <h3>PUC (12th – Science)</h3>
-    <p class="edu-place">Sri Umamaheshwari PU College, Lingasugur</p>
-    <p class="edu-meta">PUC · Science Stream · [2023 Passing Year]</p>
-
-    <span class="edu-line"></span>
-</article>
-</div>
-        <p class="edit-note">Before publishing: replace the education prompts above with Darshan's correct details.</p>
-      </div>
-    </section>
-
-    <section class="section wrap skills-section" id="skills">
-      <div class="section-heading reveal"><p class="eyebrow">03 / TOOLKIT</p><h2>Skills I'm <span>building.</span></h2><p class="section-lead">A snapshot of tools and foundations. Keep this list honest and update it as skills improve.</p></div>
-      <div class="skills-grid">
-        <article class="skill-card reveal"><span>01</span><div class="skill-icon">⌘</div><h3>HTML</h3><p>Structuring accessible web pages and content.</p></article>
-        <article class="skill-card reveal"><span>02</span><div class="skill-icon">✳</div><h3>CSS</h3><p>Styling layouts, typography and responsive interfaces.</p></article>
-        <article class="skill-card reveal"><span>03</span><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Adding interaction and dynamic behaviour to websites.</p></article>
-        <article class="skill-card reveal"><span>04</span><div class="skill-icon">Py</div><h3>Python basics</h3><p>Practising programming logic and core concepts.</p></article>
-        <article class="skill-card reveal"><span>05</span><div class="skill-icon">▣</div><h3>Responsive design</h3><p>Creating layouts for mobile, tablet and desktop.</p></article>
-        <article class="skill-card reveal"><span>06</span><div class="skill-icon">⌁</div><h3>VS Code</h3><p>Writing, organizing and testing project code.</p></article>
-        <article class="skill-card reveal"><span>07</span><div class="skill-icon">⑂</div><h3>GitHub</h3><p>Managing repositories and publishing web projects.</p></article>
-      </div>
-    </section>
-
-    <section class="section projects-section" id="projects">
-      <div class="wrap">
-        <div class="section-heading reveal"><p class="eyebrow">04 / SELECTED WORK</p><h2>Ideas into <span>practice.</span></h2><p class="section-lead">Project concepts and practice work. Replace each item with a real project description, repository and demo when available.</p></div>
-        <div class="project-grid">
-          <article class="project-card reveal"><div class="project-visual visual-a"><span>01</span><b>DK<span>.</span></b><small>PERSONAL WEB</small></div><div class="project-content"><p class="project-type">PORTFOLIO · PRACTICE</p><h3>Personal Portfolio Website</h3><p>A responsive website concept to present a student's profile, skills, projects and contact information.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
-          <article class="project-card reveal reveal-right"><div class="project-visual visual-b"><span>02</span><b>BOOKS<span>+</span></b><small>READ · DISCOVER</small></div><div class="project-content"><p class="project-type">WEB CONCEPT</p><h3>Online Book Store</h3><p>A front-end concept for browsing book categories and viewing basic book information.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
-          <article class="project-card reveal"><div class="project-visual visual-c"><span>03</span><b>STUDENT<span>/</span></b><small>LEARN · ORGANISE</small></div><div class="project-content"><p class="project-type">DASHBOARD CONCEPT</p><h3>Smart Student Dashboard</h3><p>A student dashboard concept bringing academic updates, timetable information and announcements together.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
-          <article class="project-card reveal reveal-right"><div class="project-visual visual-d"><span>04</span><b>MENU<span>↗</span></b><small>FOOD ORDERING</small></div><div class="project-content"><p class="project-type">WEB CONCEPT</p><h3>Online Food Ordering</h3><p>A front-end concept for exploring menu items, categories and a shopping-cart interface.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
-          <article class="project-card reveal"><div class="project-visual visual-e"><span>05</span><b>LIB<span>RARY</span></b><small>ORGANISE · SEARCH</small></div><div class="project-content"><p class="project-type">PRACTICE CONCEPT</p><h3>Library Management</h3><p>A practice interface for organizing book details and demonstrating search and issue/return records.</p><div class="tags"><span>HTML</span><span>CSS</span><span>Python basics</span></div></div></article>
-          <article class="project-card reveal reveal-right"><div class="project-visual visual-f"><span>06</span><b>TO-DO<span>✓</span></b><small>PLAN · COMPLETE</small></div><div class="project-content"><p class="project-type">APP CONCEPT</p><h3>Task Management App</h3><p>A simple task-planner concept for organizing activities and tracking completion.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
-          <article class="project-card reveal"><div class="project-visual visual-g"><span>07</span><b>WEATHER<span>°</span></b><small>AT A GLANCE</small></div><div class="project-content"><p class="project-type">DASHBOARD CONCEPT</p><h3>Weather Dashboard</h3><p>A dashboard concept for presenting location-based weather summaries and forecast information.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+        <div class="grid-3">
+          <article class="card card-accent reveal-item">
+            <h3>About &amp; Vision</h3>
+            <p>Learn about my academic focus, interests in software engineering, and goals as a CSE student.</p>
+            <a href="about.html" class="btn btn-forest">Go to About</a>
+          </article>
+          <article class="card card-accent reveal-item">
+            <h3>Technical Skills</h3>
+            <p>Explore 8 core technical and professional skill areas with interactive category filters.</p>
+            <a href="skills.html" class="btn btn-forest">View Skills</a>
+          </article>
+          <article class="card card-accent reveal-item">
+            <h3>Projects Showcase</h3>
+            <p>Browse 7 realistic student project descriptions, clearly labeled where details are sample entries.</p>
+            <a href="projects.html" class="btn btn-forest">Browse Projects</a>
+          </article>
+          <article class="card card-accent reveal-item">
+            <h3>Education &amp; Journey</h3>
+            <p>Review my academic background at Rajeev Institute of Technology, Hassan and learning milestones.</p>
+            <a href="education.html" class="btn btn-forest">View Education</a>
+          </article>
+          <article class="card card-accent reveal-item">
+            <h3>Printable Resume</h3>
+            <p>A clean, print-ready resume layout with a built-in Print / Save as PDF button and honest placeholders.</p>
+            <a href="resume.html" class="btn btn-forest">Open Resume</a>
+          </article>
+          <article class="card card-accent reveal-item">
+            <h3>Visitor Details</h3>
+            <p>Leave your name, email, and message—saved locally in your browser using <code>localStorage</code>.</p>
+            <a href="visitor-details.html" class="btn btn-forest">Open Guestbook</a>
+          </article>
         </div>
-        <p class="edit-note">Note: These are sample learning concepts, not claims of completed projects. Keep only projects Darshan has actually built.</p>
-      </div>
-    </section>
-
-    <section class="section wrap journey-section" id="journey">
-      <div class="section-heading reveal"><p class="eyebrow">05 / BEYOND THE CLASSROOM</p><h2>Growth is a <span>journey.</span></h2></div>
-      <div class="journey-list">
-        <article class="journey-item reveal"><span class="journey-number">01</span><div><p class="eyebrow">CERTIFICATIONS</p><h3>Courses & certificates</h3><p>Add verified course names, issuing organizations, dates and certificate links.</p></div><span class="journey-arrow">↗</span></article>
-        <article class="journey-item reveal"><span class="journey-number">02</span><div><p class="eyebrow">EXPERIENCE</p><h3>Internships & workshops</h3><p>Add confirmed internship, workshop, training or event participation details.</p></div><span class="journey-arrow">↗</span></article>
-        <article class="journey-item reveal"><span class="journey-number">03</span><div><p class="eyebrow">MILESTONES</p><h3>Achievements & activities</h3><p>Share academic achievements, competitions, volunteering and extracurricular activities.</p></div><span class="journey-arrow">↗</span></article>
-      </div>
-    </section>
-
-    <section class="resume-section">
-      <div class="wrap resume-box reveal"><div><p class="eyebrow">WANT THE DETAILS?</p><h2>Let's make it <span>easy to connect.</span></h2><p>Add a PDF named <strong>resume.pdf</strong> to this folder and the download link will work.</p></div><a class="btn btn-dark" href="resume.pdf" download>Download resume <span>↓</span></a></div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="wrap contact-layout">
-        <div class="contact-copy reveal"><p class="eyebrow">06 / CONTACT</p><h2>Have a good idea?<br><span>Let's talk.</span></h2><p>For questions, collaboration or learning opportunities, send a message. The form opens your email application; it does not send or store messages on a server.</p><a class="email-link" href="mailto:YOUR_EMAIL@example.com">nayakdarshan861@gmail.com</a> <span>↗</span></a><p class="edit-note"></p></div>
-        <form id="contactForm" class="contact-form reveal reveal-right">
-          <label for="name">Your name</label><input id="name" name="name" autocomplete="name" required maxlength="80" placeholder="Enter your name">
-          <label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@example.com">
-          <label for="message">Your message</label><textarea id="message" name="message" rows="5" required maxlength="2000" placeholder="Write your message..."></textarea>
-          <button class="btn btn-primary" type="submit">Submit details <span>↗</span></button>
-          <p class="form-note" id="formStatus" aria-live="polite">Your email app will open with the message prepared.</p>
-        </form>
       </div>
     </section>
   </main>
 
-
-    <section class="section messages-section" id="messages">
-      <div class="wrap">
-        <div class="section-heading reveal">
-          <p class="eyebrow">07 / LIVE CLASSROOM DEMO</p>
-          <h2>Visitor <span>details.</span></h2>
-          <p class="section-lead">Details submitted through the contact form appear here automatically.</p>
-        </div>
-        <div class="visitor-demo-panel reveal">
-          <div class="visitor-demo-heading">
-            <div><p class="eyebrow">FORM SUBMISSIONS</p><h3>Recent visitors</h3></div>
-            
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <span class="brand-monogram">DK</span>
+          <div>
+            <h3>Darshan Kannal</h3>
+            <p>Computer Science &amp; Engineering Student<br>Rajeev Institute of Technology, Hassan</p>
           </div>
-          <p id="visitorListStatus" class="visitor-empty">No details submitted yet. Fill in the contact form to add the first demo entry.</p>
-          <div id="visitorEntries" class="visitor-entry-list" aria-live="polite"></div>
-          <p class="visitor-privacy">Classroom demo only: entries are saved in this browser on this device. Use sample/test details, not real personal information. Other devices will not see these entries.</p>
         </div>
       </div>
-    </section>
+      <div class="footer-col">
+        <h4>Portfolio Pages</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>More</h4>
+        <ul class="footer-links">
+          <li><a href="journey.html">Learning Journey</a></li>
+          <li><a href="personal-details.html">Personal Details</a></li>
+          <li><a href="visitor-details.html">Visitor Details</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> Darshan Kannal &middot; Student Portfolio &middot; Built with HTML, CSS, JavaScript &amp; jQuery.</p>
+      <button type="button" class="back-to-top" id="backToTop" aria-label="Scroll back to top">&uarr; Top</button>
+    </div>
+  </footer>
 
-  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home">DK<span>.</span></a><p>Designed as a learning portfolio · <span id="year"></span></p><a href="#home">Back to top ↑</a></div></footer>
-  <script src="script.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
